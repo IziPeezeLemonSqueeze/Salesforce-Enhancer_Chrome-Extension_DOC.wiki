@@ -8,6 +8,9 @@ Salesforce Enhancer
     
     New Features
     
+    *   APP:  
+        \+ [SYNC] for Chrome Browsers     
+ 
     *   DOCK:  
         \+ New Tutorial  
         \+ Tutorial Animation  
