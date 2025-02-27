@@ -8,15 +8,13 @@ Salesforce Enhancer
     
     New Features
     
-    - - -
-    
     Update
     
     *   CODE SNIPPET:  
         \+ \[Fix Bug\] first Install for API VERSION  
         \+ \[Fix Bug\] visual on NEW SNIPPET  
         
-    
+- - -
 *   ### Version 1.6.3
     
     12/2024
