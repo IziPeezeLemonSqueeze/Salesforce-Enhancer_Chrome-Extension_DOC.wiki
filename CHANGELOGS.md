@@ -1,5 +1,32 @@
 Salesforce Enhancer
 
+*   ### Version 1.6.3.3
+    
+    03/2025
+    
+    CHANGELOG :
+    
+    New Features
+    
+    *   DOCK:  
+        \+ New Tutorial  
+        \+ Tutorial Animation  
+        \+ Visuals Improvements  
+        \+ New DOCK button color 
+
+    *   DOCK > Settings:
+        \+ New button [FAQ/DOC]
+        \+ New button [Buy me a coffee] 
+    
+    Update
+    
+    *   CODE SNIPPET:  
+        \+ \[Fix Bug\] API VERSION
+        \+ \[Fix Bug\] Launch SNIPPET from Developer Console 
+        \+ \[Fix Bug\] Minor Fix    
+    
+- - -
+
 *   ### Version 1.6.3.2
     
     02/2025
