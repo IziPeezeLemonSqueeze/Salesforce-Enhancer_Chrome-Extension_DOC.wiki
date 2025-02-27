@@ -18,15 +18,15 @@ Salesforce Enhancer
         \+ New DOCK button color 
 
     *   DOCK > Settings:
-        \+ New button [FAQ/DOC]
+        \+ New button [FAQ/DOC] 
         \+ New button [Buy me a coffee] 
     
     Update
     
     *   CODE SNIPPET:  
-        \+ \[Fix Bug\] API VERSION
-        \+ \[Fix Bug\] Launch SNIPPET from Developer Console 
-        \+ \[Fix Bug\] Minor Fix    
+        \+ \[Fix Bug\] API VERSION 
+        \+ \[Fix Bug\] Launch SNIPPET from Developer Console  
+        \+ \[Fix Bug\] Minor Fix   
     
 - - -
 
